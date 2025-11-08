@@ -1,0 +1,145 @@
+
+.nut-article {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f8f6f6;
+  color: #222;
+  font-family: "Poppins", sans-serif;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  line-height: 1.7;
+}
+
+.nut-header {
+  text-align: center;
+  border-bottom: 2px solid #090f0c;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.nut-title {
+  font-size: 2.2rem;
+  color: rgb(15, 15, 48);
+  margin-bottom: 10px;
+}
+
+.nut-meta {
+  font-size: 0.9rem;
+  color:rgb(12, 3, 3);
+
+}
+
+.nut-meta span {
+  margin: 0 5px;
+}
+
+.nut-section {
+  margin-top: 30px;
+}
+
+.nut-section h2 {
+  color:#090f0c;
+  margin-bottom: 10px;
+  border-left: 5px solid #030504;
+  padding-left: 10px;
+}
+
+.nut-section h3 {
+  color: #2e4053;
+  margin-top: 15px;
+}
+
+.nut-section p,
+.nut-section ul,
+.nut-section ol {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+ul, ol {
+  padding-left: 25px;
+}
+
+ul li, ol li {
+  margin-bottom: 6px;
+}
+
+
+.meal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.meal-table th {
+  background:#090f0c;
+  color: white;
+  text-align: left;
+  padding: 10px;
+}
+
+.meal-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.meal-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.nut-footer {
+  border-top: 2px solid#176d6d;
+  margin-top: 40px;
+  padding-top: 15px;
+  text-align: center;
+}
+
+.nut-footer p {
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.btn {
+  padding: 10px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-save {
+  background-color: #0a0e0c;
+  color: white;
+}
+
+.btn-save:hover {
+  background-color: #040505;
+}
+
+.btn-share {
+  background-color: #000;
+  color: white;
+}
+
+.btn-share:hover {
+  background-color: #333;
+}
+
+@media (max-width: 768px) {
+  .nut-article {
+    padding: 20px;
+  }
+
+  .nut-title {
+    font-size: 1.8rem;
+  }
+
+  .meal-table th,
+  .meal-table td {
+    font-size: 0.9rem;
+  }
+}

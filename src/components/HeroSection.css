@@ -1,0 +1,148 @@
+/* .card-service {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items:center;
+}
+.card{
+    list-style: none;
+
+}
+.card img {
+    width: 250px;
+    border-radius: 10px;
+    height: 150px;
+transition: transform 0.3s ease-in-out ;
+}
+.card img:hover {
+    transform:  scale(1.05);
+} */
+
+.home-container {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(rgb(157, 157, 158));
+  color: #002b5b;
+  padding-bottom: 50px;
+}
+.hero-section {
+  text-align: center;
+  background: linear-gradient(rgb(3, 3, 54));
+  color: white;
+  padding: 80px 20px;
+  border-bottom-left-radius: 50% 15%;
+  border-bottom-right-radius: 50% 15%;
+  box-shadow: 0 4px 20px rgba(0, 50, 150, 0.2);
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.hero-section p {
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+.services-section {
+  text-align: center;
+  margin-top: 60px;
+  padding: 20px;
+}
+
+.services-section h2 {
+  color: #072d47;
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+.card-service {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* .card {
+  background:rgb(11, 11, 70);
+  width: 220px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 80, 200, 0.1);
+  transition: all 0.3s ease;
+  padding: 20px;
+} */
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 80, 200, 0.2);
+}
+
+.card img {
+  width: 200px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  color: #052546;
+  font-weight: 600;
+}
+
+.intro-section {
+  background: linear-gradient(rgb(3, 3, 54));
+  margin-top: 60px;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 6px 20px rgba(229, 229, 235, 0.05);
+}
+
+.intro-section h2 {
+  color: #e8edf0;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.intro-section p {
+  color: #fff9f9;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto;
+}
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .card-service {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 200%;
+  }
+
+  .intro-section {
+    width: 90%;
+  }
+}
+.card img {
+    width: 250px;
+    border-radius: 10px;
+    height: 150px;
+transition: transform 0.3s ease-in-out ;
+}
+.card img:hover {
+    transform:  scale(1.05);
+} 
+

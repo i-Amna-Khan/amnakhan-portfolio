@@ -1,0 +1,136 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(rgb(3, 3, 54));
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+}
+
+.portfolio-container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px;
+  background:white;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(240, 237, 237, 0.3);
+}
+.section {
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  border-left: 6px solid #ffffff;
+  padding-left: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color:black;
+}
+
+.section-box {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.section-box:hover {
+  transform: translateY(-5px);
+  background: rgba(231, 226, 226, 0.2);
+}
+
+.section-box p {
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+  color: black;
+  text-align: justify;
+}
+.sub-title {
+  margin-top: 25px;
+  font-size: 1.4rem;
+  color: black;
+  border-bottom: 2px solid #ffffff;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.degree-text {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color:black;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.list li {
+  background: rgba(240, 235, 235, 0.2);
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  color:black;
+  transition: all 0.3s ease;
+}
+
+.list li:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: translateX(5px);
+}
+.text-center {
+  text-align: center;
+}
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section {
+  animation: fadeInUp 1s ease both;
+}
+@media (max-width: 900px) {
+  .portfolio-container {
+    padding: 25px;
+    margin: 30px 15px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .sub-title {
+    font-size: 1.2rem;
+  }
+
+  .section-box p {
+    font-size: 1rem;
+  }
+
+  .list li {
+    font-size: 0.95rem;
+  }
+}
+
+.footer {
+  text-align: center;
+  color: #e6faff;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
